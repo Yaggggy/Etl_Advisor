@@ -1,0 +1,103 @@
+# =========================
+# OS / Editor
+# =========================
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =========================
+# Environment / Secrets
+# =========================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+
+# =========================
+# Logs / Runtime
+# =========================
+*.log
+logs/
+backend/logs/
+*.pid
+*.seed
+
+# =========================
+# Python (Backend)
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+
+
+# Packaging / build
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# Testing / tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pyre/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Alembic / SQLite local files (if used)
+*.sqlite
+*.sqlite3
+
+# =========================
+# Node / React (Frontend)
+# =========================
+frontend/node_modules/
+frontend/build/
+frontend/.cache/
+frontend/.eslintcache
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+frontend/pnpm-debug.log*
+
+# Generic Node
+node_modules/
+.npm/
+.pnpm-store/
+
+# =========================
+# Data / Index Artifacts
+# =========================
+backend/vector_store/
+backend/vector_store/**
+
+!backend/vector_store/.gitkeep
+
+# =========================
+# Docker
+# =========================
+*.tar
+
+# =========================
+# Misc
+# =========================
+.tmp/
+tmp/
+.cache/
